@@ -1,0 +1,4 @@
+requests
+pandas
+oracledb
+python-dotenv
